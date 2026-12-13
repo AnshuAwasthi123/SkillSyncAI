@@ -1,0 +1,123 @@
+.container{
+    width:90%;
+    max-width:1200px;
+    margin:40px auto;
+}
+
+.header{
+    background:linear-gradient(135deg,#2563eb,#1e40af);
+    color:white;
+    padding:30px;
+    border-radius:15px;
+    text-align:center;
+    margin-bottom:30px;
+    box-shadow:0 10px 25px rgba(0,0,0,.15);
+}
+
+.header h1{
+    margin:0;
+    font-size:40px;
+}
+
+.header p{
+    margin-top:10px;
+    opacity:.9;
+}
+
+.upload-card,
+.card{
+    background:#fff;
+    border-radius:15px;
+    padding:25px;
+    margin-bottom:25px;
+    box-shadow:0 8px 20px rgba(0,0,0,.08);
+}
+
+.upload-card{
+    text-align:center;
+}
+
+input[type=file]{
+    width:100%;
+    padding:15px;
+    border:2px dashed #2563eb;
+    border-radius:10px;
+    margin-bottom:20px;
+    cursor:pointer;
+}
+
+button{
+    background:#2563eb;
+    color:#fff;
+    border:none;
+    padding:12px 30px;
+    border-radius:8px;
+    font-size:16px;
+    cursor:pointer;
+    transition:.3s;
+}
+
+button:hover{
+    background:#1d4ed8;
+    transform:translateY(-2px);
+}
+
+.cards{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(320px,1fr));
+    gap:20px;
+}
+
+.progress{
+    width:100%;
+    height:18px;
+    background:#ddd;
+    border-radius:20px;
+    overflow:hidden;
+    margin-top:15px;
+}
+
+.progress-bar{
+    height:100%;
+    background:linear-gradient(90deg,#22c55e,#16a34a);
+}
+
+.badge{
+    display:inline-block;
+    background:#22c55e;
+    color:white;
+    padding:8px 15px;
+    border-radius:20px;
+    margin:5px;
+    font-size:14px;
+}
+
+.badge-red{
+    display:inline-block;
+    background:#ef4444;
+    color:white;
+    padding:8px 15px;
+    border-radius:20px;
+    margin:5px;
+    font-size:14px;
+}
+
+textarea{
+    width:100%;
+    height:350px;
+    border-radius:10px;
+    border:1px solid #ccc;
+    padding:15px;
+    resize:none;
+}
+
+h2{
+    color:#1e3a8a;
+}
+
+.score{
+    font-size:42px;
+    font-weight:bold;
+    color:#2563eb;
+    text-align:center;
+}
